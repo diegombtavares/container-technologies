@@ -10,6 +10,7 @@ metadata:
     service.beta.kubernetes.io/aws-load-balancer-type: external
     service.beta.kubernetes.io/aws-load-balancer-nlb-target-type: ip
     service.beta.kubernetes.io/aws-load-balancer-scheme: internet-facing
+    alb.ingress.kubernetes.io/subnets: subnet-0fc3002c5949f5adc, subnet-0f42d066be66fe6ab, subnet-0fa14212ec4b7fb50
 spec:
   selector:
     app: nginx
